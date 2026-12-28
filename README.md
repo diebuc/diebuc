@@ -1,16 +1,15 @@
 ### Hi there, I'm Diego 👋
 
-Full-Stack Engineer evolving into Platform Engineering and Cloud Infrastructure.
-Currently building projects around:
+Software developer turned DevOps, based in Madrid, Spain 🇪🇸.
 
-* ☁️ AWS enterprise architectures
-* 🏗️ Infrastructure as Code (Terraform)
-* 🔧 DevOps automation and tooling
-* 💰 Cloud cost optimization (FinOps)
+I spent years writing code. Now I mostly work on getting it to production:
 
-🎯 Also Looking For
-Opportunities in Platform Engineering, DevOps, Cloud Infrastructure, Serverless, and FinOps roles.
+* 🔧 CI/CD with Jenkins, GitLab and GitHub
+* 🐍 Python and Bash for whatever is worth automating
+* 🐳 Docker and Kubernetes
+* 🏗️ Infrastructure as Code with Terraform
+* 🤖 GitHub Copilot and Claude Code as everyday tools
 
-Based in Madrid, Spain 🇪🇸
+☁️ Google Cloud Associate Cloud Engineer and 3x AWS Associate
 
-Let's connect! Always happy to discuss cloud architecture, automation, or interesting opportunities.
+Let's connect! Always happy to talk about CI/CD, automation and cloud.
